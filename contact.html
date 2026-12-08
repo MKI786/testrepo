@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Minimal Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Minimal.</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Have a project in mind? Fill out the form below and we will get back to you within 24 hours.</p>
+
+    <form action="#" method="post">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Ali Khan" required>
+      </div>
+
+      <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="ali@example.com" required>
+      </div>
+
+      <div>
+        <label for="subject">Service</label>
+        <select id="subject" name="subject">
+          <option value="starter">Starter Landing Page</option>
+          <option value="standard">Multi-Page Website</option>
+          <option value="other">General Inquiry</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <h2>Direct Contact Info</h2>
+    <ul>
+      <li><strong>Email:</strong> hello@minimalstudio.com</li>
+      <li><strong>Phone:</strong> +92 300 1234567</li>
+      <li><strong>Location:</strong> Islamabad, Pakistan</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Minimal Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
